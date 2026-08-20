@@ -3,7 +3,9 @@
 Interactive type specimen for **YF Grid**, the in-house display face built from the
 YF monogram grid. Regular · 400 · v3.000.
 
-Open `index.html` in any browser. No build step, no dependencies, no network calls —
+**Live:** https://yfagency.github.io/yf-grid-specimen/
+
+Or open `index.html` in any browser. No build step, no dependencies, no network calls —
 the face is embedded in the page as a base64 woff2, so the specimen renders correctly
 on a machine that does not have the font installed.
 
